@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Valentina</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="Mainprompt">
+            <img class="image" src="images/1.jpeg"></img>
+            <h1 class="hh" id="name">Hola Guapa!</h1>
+            <p class="pp" id="question">Quieres ser mi san valentin?</p>
+            <div class="buttons">
+                <button id="no-button" onclick="showMessage('No')">No</button>
+                <button onclick="showMessage('Yes')" id="yesButton">Si</button>
+            </div>
+            <div class="hidden-message" id="no-message">
+                <p>Casi, pero NO!</p>
+            </div>
+            <div class="hidden-message" id="yes-message">
+                <p>WIIII! Nos vemos el 14, I love U.</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
